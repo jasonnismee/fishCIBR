@@ -1,0 +1,58 @@
+{
+  "format_version": 1,
+  "method": "grid",
+  "source": "human_ratings.csv",
+  "annotator": "judge01",
+  "dimensions": 671,
+  "macro_weights": {
+    "color": 0.45,
+    "shape": 0.3,
+    "texture": 0.25
+  },
+  "family_weights": {
+    "glcm": 0.125,
+    "lbp": 0.125,
+    "geometry": 0.09999999999999999,
+    "contour": 0.09999999999999999,
+    "fourier": 0.09999999999999999,
+    "hsv": 0.15,
+    "moments": 0.15,
+    "spatial": 0.15
+  },
+  "metrics": {
+    "baseline": {
+      "train_ndcg": 0.6608572505455327,
+      "validation_ndcg": 0.8183647777978907,
+      "test_ndcg": 0.7178576768651462
+    },
+    "selected": {
+      "train_ndcg": 0.6891490747280931,
+      "validation_ndcg": 0.8342772608081557,
+      "test_ndcg": 0.7609164647759585
+    }
+  },
+  "query_split": {
+    "train": [
+      "0106",
+      "0187",
+      "0248",
+      "0334",
+      "0481",
+      "0742",
+      "0851",
+      "0964"
+    ],
+    "validation": [
+      "0000",
+      "0634",
+      "0917"
+    ],
+    "test": [
+      "0042",
+      "0372",
+      "0573"
+    ]
+  },
+  "selection_reason": "Selected by train shortlist and validation NDCG (small-sample exploratory).",
+  "warning": "Exploratory 14 gallery-as-query study; NDCG measured ONLY within judged pools. Test split has been seen in previous project runs, so it is not fresh external validation."
+}

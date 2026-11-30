@@ -1,0 +1,67 @@
+{
+  "query_source": "C:\\Users\\Admin\\Downloads\\camap.jpg",
+  "excluded_ids": [],
+  "modes": {
+    "indices_671": {
+      "dimensions": 671,
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "kind": "original 8 feature families"
+    },
+    "auto_human_671": {
+      "dimensions": 671,
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.09999999999999999,
+        "contour": 0.09999999999999999,
+        "fourier": 0.09999999999999999,
+        "hsv": 0.15,
+        "moments": 0.15,
+        "spatial": 0.15
+      },
+      "kind": "learned 3 macro weights / 8 families",
+      "macro_weights": {
+        "color": 0.45,
+        "shape": 0.3,
+        "texture": 0.25
+      },
+      "optimization_source": "human_ratings.csv"
+    }
+  },
+  "calibration_scales": {
+    "glcm": 1.0045154046890068,
+    "lbp": 0.024190926948462824,
+    "geometry": 1.1708335899191546,
+    "contour": 1.2960808073592758,
+    "fourier": 1.32705930681001,
+    "hsv": 0.7478874159492738,
+    "moments": 1.2721247208566253,
+    "spatial": 0.71834849697473
+  },
+  "top5": {
+    "indices_671": [
+      "0188",
+      "0432",
+      "0020",
+      "0755",
+      "0475"
+    ],
+    "auto_human_671": [
+      "0432",
+      "0188",
+      "0016",
+      "0020",
+      "0475"
+    ]
+  },
+  "note": "Distances comparable only within the same model; small judged-pool tests do not prove global similarity."
+}
