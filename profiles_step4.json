@@ -1,0 +1,61 @@
+{
+  "study_note": "Exploratory models chosen using 14 gallery-as-query fish images; NOT independently validated on external queries.",
+  "profiles": {
+    "visual_587": {
+      "purpose": "Human-rated appearance similarity; exploratory Exhaustive 255 winner",
+      "dimensions": 587,
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "hsv": "hsv_12x4x4",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.2,
+        "geometry": 0.2,
+        "contour": 0.2,
+        "hsv": 0.2,
+        "spatial": 0.2
+      }
+    },
+    "indices_671": {
+      "purpose": "Eight-feature baseline selected as image-index proxy comparator",
+      "dimensions": 671,
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x4x4",
+        "moments": "moments_default",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      }
+    },
+    "robust_259": {
+      "purpose": "Image alteration robustness (same original fish recovery), not a substitute for visual similarity",
+      "dimensions": 259,
+      "variants": {
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "hsv": "hsv_12x4x4"
+      },
+      "weights": {
+        "geometry": 0.3333333333333333,
+        "contour": 0.3333333333333333,
+        "hsv": 0.3333333333333333
+      }
+    }
+  }
+}

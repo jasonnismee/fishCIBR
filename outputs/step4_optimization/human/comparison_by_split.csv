@@ -1,0 +1,13 @@
+﻿model,split,score,dimensions,families,queries,queries_with_ndcg,ndcg_at_5_pool,precision_at_5_pool,mean_human_at_5_pool,pairwise_accuracy,decisive_pairs,ties,neither
+baseline_671,train,0.660857,671,8,8,8,0.660857,0.575,1.675,0.666667,12,2,11
+baseline_671,validation,0.818365,671,8,3,3,0.818365,0.6,2.0,,0,0,0
+baseline_671,test,0.717858,671,8,3,3,0.717858,0.666667,2.133333,,0,0,0
+candidate_883,train,0.657031,883,8,8,8,0.657031,0.575,1.675,0.75,12,2,11
+candidate_883,validation,0.825082,883,8,3,3,0.825082,0.6,2.0,,0,0,0
+candidate_883,test,0.717858,883,8,3,3,0.717858,0.666667,2.133333,,0,0,0
+exhaustive_255,train,0.743449,587,5,8,8,0.743449,0.675,1.825,0.75,12,2,11
+exhaustive_255,validation,0.790542,587,5,3,3,0.790542,0.6,1.933333,,0,0,0
+exhaustive_255,test,0.737844,587,5,3,3,0.737844,0.8,2.2,,0,0,0
+optuna_tpe,train,0.79981,712,6,8,8,0.79981,0.725,1.925,0.75,12,2,11
+optuna_tpe,validation,0.829033,712,6,3,3,0.829033,0.666667,2.066667,,0,0,0
+optuna_tpe,test,0.67923,712,6,3,3,0.67923,0.733333,2.133333,,0,0,0

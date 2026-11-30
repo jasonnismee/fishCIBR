@@ -1,0 +1,146 @@
+{
+  "method_note": "No human judgments; RGB-union likeness, mask IoU and edge cosine proxy on all 999 other fish per query.",
+  "split": {
+    "train": [
+      "0106",
+      "0187",
+      "0248",
+      "0334",
+      "0481",
+      "0742",
+      "0851",
+      "0964"
+    ],
+    "validation": [
+      "0000",
+      "0634",
+      "0917"
+    ],
+    "test": [
+      "0042",
+      "0372",
+      "0573"
+    ]
+  },
+  "models": {
+    "baseline_671": {
+      "name": "baseline_671",
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x4x4",
+        "moments": "moments_default",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "dimensions": 671,
+      "families": 8
+    },
+    "candidate_883": {
+      "name": "candidate_883",
+      "variants": {
+        "glcm": "glcm_L32_d123",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x6x4",
+        "moments": "moments_default",
+        "spatial": "spatial_4x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "dimensions": 883,
+      "families": 8
+    },
+    "exhaustive_255": {
+      "name": "exhaustive_255",
+      "variants": {
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "moments": "moments_default",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "geometry": 0.2,
+        "contour": 0.2,
+        "fourier": 0.2,
+        "moments": 0.2,
+        "spatial": 0.2
+      },
+      "dimensions": 380,
+      "families": 5
+    },
+    "optuna_tpe": {
+      "name": "optuna_tpe",
+      "variants": {
+        "geometry": "geometry_default",
+        "contour": "contour_N32"
+      },
+      "weights": {
+        "geometry": 0.3656839481985161,
+        "contour": 0.634316051801484
+      },
+      "dimensions": 35,
+      "families": 2
+    }
+  },
+  "exhaustive_selection": {
+    "mask": 220,
+    "train_score": 0.436661,
+    "validation_score": 0.629999,
+    "train_metrics": {
+      "queries": 8,
+      "index_ndcg_at_5": 0.748322,
+      "reference_overlap_at_5": 0.125,
+      "mean_index_at_5": 0.677579,
+      "rgb_similarity_at_5": 0.788739,
+      "mask_iou_at_5": 0.808021,
+      "edge_cosine_at_5": 0.435976
+    },
+    "validation_metrics": {
+      "queries": 3,
+      "index_ndcg_at_5": 0.859998,
+      "reference_overlap_at_5": 0.4,
+      "mean_index_at_5": 0.706576,
+      "rgb_similarity_at_5": 0.801028,
+      "mask_iou_at_5": 0.816106,
+      "edge_cosine_at_5": 0.502594
+    }
+  },
+  "optuna_selection": {
+    "trial": 19,
+    "train_score": 0.4723915,
+    "validation_score": 0.519952,
+    "validation_metrics": {
+      "queries": 3,
+      "index_ndcg_at_5": 0.773237,
+      "reference_overlap_at_5": 0.266667,
+      "mean_index_at_5": 0.68854,
+      "rgb_similarity_at_5": 0.764997,
+      "mask_iou_at_5": 0.823343,
+      "edge_cosine_at_5": 0.47728
+    }
+  }
+}

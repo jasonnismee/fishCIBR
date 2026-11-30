@@ -1,0 +1,10 @@
+{
+  "study": "EXPLORATORY_GALLERY_AS_QUERY",
+  "number_queries": 14,
+  "gallery_queries": 14,
+  "external_queries": 0,
+  "rated_candidate_pairs": 445,
+  "pairwise_votes": 25,
+  "omitted_queries": [],
+  "warning": "NDCG@5 is within judged candidate pool; not true full-gallery NDCG. Only 14 gallery-as-query examples and A/B votes largely from one query: hypothesis generation, not a final perceptual optimum."
+}

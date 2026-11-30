@@ -1,0 +1,10 @@
+﻿he_quy_chieu,metric,chi_so,Baseline 671,Candidate 883,Exhaustive 255,Optuna TPE,dien_giai
+HUMAN 0–3 + A/B,ndcg_at_5_pool,NDCG@5 trên ứng viên đã chấm,0.717858,0.717858,0.737844,0.67923,"Nhãn cảm nhận của người, không phải đánh giá trên toàn bộ 1.000 ảnh"
+HUMAN 0–3 + A/B,precision_at_5_pool,Precision@5 (điểm >=2),0.666667,0.666667,0.8,0.733333,"Dựa trên người chấm, phụ thuộc độ khó tập ảnh"
+HUMAN 0–3 + A/B,pairwise_accuracy,Pairwise accuracy,,,,,Chỉ từ các cặp A/B có lựa chọn dứt khoát; có thể chủ yếu từ 0334
+CHỈ SỐ ẢNH TỰ ĐỘNG,index_ndcg_at_5,NDCG@5 theo chỉ số ảnh,0.793615,0.793226,0.784155,0.774375,"Nhãn tự động từ RGB, mask IoU và cạnh, KHÔNG phải ground truth con người"
+CHỈ SỐ ẢNH TỰ ĐỘNG,reference_overlap_at_5,Trùng Top5 chỉ số ảnh,0.333333,0.333333,0.266667,0.2,Giao Top5 CBIR với Top5 của chỉ số tự động trên 999 ứng viên
+CHỈ SỐ ẢNH TỰ ĐỘNG,mean_index_at_5,Điểm chỉ số ảnh Top5,0.697569,0.697569,0.705754,0.699566,"Điểm RGB/shape/edge trung bình, 0–1, càng cao càng sát tiêu chí tự chọn"
+ĐỘ BỀN KỸ THUẬT,hit_at_1,Hit@1 tìm lại ảnh gốc,0.777778,0.777778,1.0,1.0,"Ảnh truy vấn là ảnh gốc bị biến đổi, ảnh gốc có mặt trong gallery"
+ĐỘ BỀN KỸ THUẬT,recall_at_5,Recall@5 tìm lại ảnh gốc,0.777778,0.777778,1.0,1.0,Không đánh giá mức giống giữa các con cá khác nhau
+ĐỘ BỀN KỸ THUẬT,mrr,MRR tìm lại ảnh gốc,0.780422,0.780886,1.0,1.0,Trung bình nghịch đảo hạng của ảnh gốc

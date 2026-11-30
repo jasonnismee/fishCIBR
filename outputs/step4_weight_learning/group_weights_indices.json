@@ -1,0 +1,58 @@
+{
+  "format_version": 1,
+  "source": "image_indices_rgb_mask_edge",
+  "method": "optuna",
+  "dimensions": 671,
+  "macro_weights": {
+    "color": 0.2522725222269595,
+    "shape": 0.6425329289890468,
+    "texture": 0.10519454878399373
+  },
+  "family_weights": {
+    "glcm": 0.052597274391996865,
+    "lbp": 0.052597274391996865,
+    "geometry": 0.21417764299634892,
+    "contour": 0.21417764299634892,
+    "fourier": 0.21417764299634892,
+    "hsv": 0.08409084074231983,
+    "moments": 0.08409084074231983,
+    "spatial": 0.08409084074231983
+  },
+  "metric": "0.5*IndexNDCG@5 + 0.5*ReferenceTop5Overlap",
+  "metrics": {
+    "baseline": {
+      "train": 0.36769240451031604,
+      "validation": 0.4742454868601796,
+      "test": 0.5634741229010701
+    },
+    "selected": {
+      "train": 0.4328209603729568,
+      "validation": 0.6031676244392511,
+      "test": 0.6310925868278875
+    }
+  },
+  "query_split": {
+    "train": [
+      "0106",
+      "0187",
+      "0248",
+      "0334",
+      "0481",
+      "0742",
+      "0851",
+      "0964"
+    ],
+    "validation": [
+      "0000",
+      "0634",
+      "0917"
+    ],
+    "test": [
+      "0042",
+      "0372",
+      "0573"
+    ]
+  },
+  "selection_reason": "Selected by train shortlist and validation NDCG (small-sample exploratory).",
+  "warning": "Engineered image-index reference, NOT objective visual truth. Queries belong to 1000-image gallery; test IDs may have been seen in earlier project runs."
+}

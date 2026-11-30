@@ -1,0 +1,105 @@
+{
+  "query_source": "gallery:0679",
+  "exclusions": [
+    "0679"
+  ],
+  "profiles": {
+    "visual_587": {
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "hsv": "hsv_12x4x4",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.2,
+        "geometry": 0.2,
+        "contour": 0.2,
+        "hsv": 0.2,
+        "spatial": 0.2
+      },
+      "dimensions": 587,
+      "top_ids": [
+        "0686",
+        "0688",
+        "0680",
+        "0683",
+        "0235"
+      ]
+    },
+    "indices_671": {
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x4x4",
+        "moments": "moments_default",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "dimensions": 671,
+      "top_ids": [
+        "0686",
+        "0688",
+        "0235",
+        "0486",
+        "0464"
+      ]
+    },
+    "robust_259": {
+      "variants": {
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "hsv": "hsv_12x4x4"
+      },
+      "weights": {
+        "geometry": 0.3333333333333333,
+        "contour": 0.3333333333333333,
+        "hsv": 0.3333333333333333
+      },
+      "dimensions": 259,
+      "top_ids": [
+        "0686",
+        "0688",
+        "0685",
+        "0680",
+        "0682"
+      ]
+    }
+  },
+  "top_k": 5,
+  "top_k_overlap_counts": {
+    "visual_587__indices_671": 3,
+    "visual_587__robust_259": 3,
+    "indices_671__robust_259": 2
+  },
+  "calibration_scales": {
+    "glcm": 1.0045154046890068,
+    "lbp": 0.024190926948462824,
+    "geometry": 1.1708335899191546,
+    "contour": 1.2960808073592758,
+    "fourier": 1.32705930681001,
+    "hsv": 0.7478874159492738,
+    "moments": 1.2721247208566253,
+    "spatial": 0.71834849697473
+  },
+  "notes": [
+    "Distances are gallery-calibrated weighted sums. Lower is closer WITHIN a mode.",
+    "Distances from DIFFERENT profiles are not directly comparable.",
+    "The 587-dim mode is exploratory and based on one human annotator.",
+    "The 671-dim mode is a proxy-index baseline; not an objective truth of visual similarity.",
+    "The 259-dim mode evaluates transformed-image robustness, not different-fish resemblance."
+  ]
+}

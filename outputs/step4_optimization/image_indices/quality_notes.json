@@ -1,0 +1,27 @@
+{
+  "reference": "UNSUPERVISED_IMAGE_INDEX_PROXY_NOT_HUMAN_GROUND_TRUTH",
+  "query_ids": [
+    "0000",
+    "0042",
+    "0106",
+    "0187",
+    "0248",
+    "0334",
+    "0372",
+    "0481",
+    "0573",
+    "0634",
+    "0742",
+    "0851",
+    "0917",
+    "0964"
+  ],
+  "full_gallery_count": 1000,
+  "self_match_excluded": true,
+  "color_metric": "1 - mean absolute RGB pixel difference on union of aligned masks /255",
+  "shape_metric": "IoU of foreground masks after preserving aspect and centering fish crop",
+  "texture_metric": "cosine similarity of Sobel edge-magnitude maps",
+  "reference_formula": "(color+shape+edge)/3",
+  "objective": "0.5*NDCG@5 using reference score^4 as gain + 0.5*Top5-overlap with reference",
+  "warning": "Image indices are engineered proxies, not objective truth about human visual similarity. Score will favor structures represented by the chosen indices; color, mask, edge are not independent of CBIR descriptor families. Gallery queries are NOT external held-out queries."
+}

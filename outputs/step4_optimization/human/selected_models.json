@@ -1,0 +1,160 @@
+{
+  "method_note": "Human graded-pool NDCG@5 optimization. A/B supplementary; all original unjudged gallery candidates excluded from NDCG.",
+  "split": {
+    "train": [
+      "gallery:0106",
+      "gallery:0187",
+      "gallery:0248",
+      "gallery:0334",
+      "gallery:0481",
+      "gallery:0742",
+      "gallery:0851",
+      "gallery:0964"
+    ],
+    "validation": [
+      "gallery:0000",
+      "gallery:0634",
+      "gallery:0917"
+    ],
+    "test": [
+      "gallery:0042",
+      "gallery:0372",
+      "gallery:0573"
+    ]
+  },
+  "models": {
+    "baseline_671": {
+      "name": "baseline_671",
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x4x4",
+        "moments": "moments_default",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "dimensions": 671,
+      "families": 8
+    },
+    "candidate_883": {
+      "name": "candidate_883",
+      "variants": {
+        "glcm": "glcm_L32_d123",
+        "lbp": "lbp_P8_R1",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "fourier": "fourier_K16",
+        "hsv": "hsv_12x6x4",
+        "moments": "moments_default",
+        "spatial": "spatial_4x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.125,
+        "lbp": 0.125,
+        "geometry": 0.125,
+        "contour": 0.125,
+        "fourier": 0.125,
+        "hsv": 0.125,
+        "moments": 0.125,
+        "spatial": 0.125
+      },
+      "dimensions": 883,
+      "families": 8
+    },
+    "exhaustive_255": {
+      "name": "exhaustive_255",
+      "variants": {
+        "glcm": "glcm_L32_d12",
+        "geometry": "geometry_default",
+        "contour": "contour_N64",
+        "hsv": "hsv_12x4x4",
+        "spatial": "spatial_3x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.2,
+        "geometry": 0.2,
+        "contour": 0.2,
+        "hsv": 0.2,
+        "spatial": 0.2
+      },
+      "dimensions": 587,
+      "families": 5
+    },
+    "optuna_tpe": {
+      "name": "optuna_tpe",
+      "variants": {
+        "glcm": "glcm_L32_d123",
+        "geometry": "geometry_default",
+        "contour": "contour_N128",
+        "hsv": "hsv_8x4x4",
+        "moments": "moments_default",
+        "spatial": "spatial_4x2_8x3x2"
+      },
+      "weights": {
+        "glcm": 0.26309361431118394,
+        "geometry": 0.16742050277525342,
+        "contour": 0.11198775835856715,
+        "hsv": 0.02474475916408694,
+        "moments": 0.15705016303217983,
+        "spatial": 0.27570320235872875
+      },
+      "dimensions": 712,
+      "families": 6
+    }
+  },
+  "exhaustive_selection": {
+    "mask": 173,
+    "train_score": 0.743449,
+    "validation_score": 0.790542,
+    "train_metrics": {
+      "queries": 8,
+      "queries_with_ndcg": 8,
+      "ndcg_at_5_pool": 0.743449,
+      "precision_at_5_pool": 0.675,
+      "mean_human_at_5_pool": 1.825,
+      "pairwise_accuracy": 0.75,
+      "decisive_pairs": 12,
+      "ties": 2,
+      "neither": 11
+    },
+    "validation_metrics": {
+      "queries": 3,
+      "queries_with_ndcg": 3,
+      "ndcg_at_5_pool": 0.790542,
+      "precision_at_5_pool": 0.6,
+      "mean_human_at_5_pool": 1.933333,
+      "pairwise_accuracy": null,
+      "decisive_pairs": 0,
+      "ties": 0,
+      "neither": 0
+    }
+  },
+  "optuna_selection": {
+    "trial": 58,
+    "train_score": 0.79981,
+    "validation_score": 0.829033,
+    "validation_metrics": {
+      "queries": 3,
+      "queries_with_ndcg": 3,
+      "ndcg_at_5_pool": 0.829033,
+      "precision_at_5_pool": 0.666667,
+      "mean_human_at_5_pool": 2.066667,
+      "pairwise_accuracy": null,
+      "decisive_pairs": 0,
+      "ties": 0,
+      "neither": 0
+    }
+  }
+}

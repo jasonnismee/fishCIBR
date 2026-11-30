@@ -1,0 +1,28 @@
+{
+  "study": "CONTROLLED_AUGMENTATION_EXACT_MATCH_BENCHMARK",
+  "sources": 14,
+  "number_queries": 42,
+  "gallery_size": 1000,
+  "augmentations": [
+    "darken",
+    "blur",
+    "jpeg"
+  ],
+  "source_ids": [
+    "0000",
+    "0042",
+    "0106",
+    "0187",
+    "0248",
+    "0334",
+    "0372",
+    "0481",
+    "0573",
+    "0634",
+    "0742",
+    "0851",
+    "0917",
+    "0964"
+  ],
+  "warning": "These numbers measure the ability to retrieve the SAME original image after synthetic perturbations. They do NOT measure retrieval of different but visually similar fish and should NOT be compared directly to human-rated NDCG. Very easy perturbations may saturate Hit@1; stronger augmentations are a separate study."
+}
